@@ -1,0 +1,68 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+    var email = ViewBag.Email as string ?? "chief@example.com";
+    var name = "Chief";
+    var role = "Programmer Analyst Trainee";
+    var dept = ".NET Full Stack (Angular)";
+    var location = "Chennai, India";
+}
+
+<div class="row g-4">
+    <!-- Profile Header -->
+    <div class="col-12">
+        <div class="card card-glass p-4">
+            <div class="d-flex align-items-center gap-4 flex-wrap">
+                <img class="avatar-xl" src="https://i.pravatar.cc/150?img=12" alt="avatar" />
+                <div class="flex-grow-1">
+                    <h2 class="fw-bold mb-1">Welcome, <span class="text-warning">@name</span> ✨</h2>
+                    <p class="mb-2 text-white-50">Great to see you! Here’s your quick overview.</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge badge-soft">Email: @email</span>
+                        <span class="badge badge-soft">@role</span>
+                        <span class="badge badge-soft">@dept</span>
+                        <span class="badge badge-soft">@location</span>
+                    </div>
+                </div>
+                <div class="d-flex gap-2">
+                    <a class="btn btn-outline-light" asp-controller="Users" asp-action="Login">Switch account</a>
+                    <form asp-controller="Users" asp-action="Logout" method="post">
+                        <button class="btn btn-neo" type="submit">Logout</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="col-md-4">
+        <div class="stat">
+            <div class="d-flex justify-content-between">
+                <span class="text-white-50">Projects</span>
+                <span>📦</span>
+            </div>
+            <h3 class="mt-2 mb-0">4</h3>
+            <small class="text-white-50">2 active • 2 completed</small>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="stat">
+            <div class="d-flex justify-content-between">
+                <span class="text-white-50">Skills</span>
+                <span>🛠️</span>
+            </div>
+            <h3 class="mt-2 mb-0">C#, EF Core, Angular</h3>
+            <small class="text-white-50">Learning SQL &amp; API integration</small>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="stat">
+            <div class="d-flex justify-content-between">
+                <span class="text-white-50">Status</span>
+                <span>🚀</span>
+            </div>
+            <h3 class="mt-2 mb-0">On Track</h3>
+            <small class="text-white-50">Keep pushing! Interview ready soon.</small>
+        </div>
+    </div>
+</div>
+``

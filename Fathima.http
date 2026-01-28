@@ -1,0 +1,6 @@
+@Fathima_HostAddress = http://localhost:5183
+
+GET {{Fathima_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
